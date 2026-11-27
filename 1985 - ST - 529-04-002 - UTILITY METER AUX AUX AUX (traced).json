@@ -1,0 +1,107 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - 529-04-002 - UTILITY METER AUX AUX AUX.jpg",
+ "version": 1,
+ "trace": "_traces/fff2da1c59529806.svg",
+ "sheet": {
+  "number": "529-04-002",
+  "title": "Aui Utility Heter Aui Aux Aux Aux",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1036, 2000],
+  "mm": [223.7, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 223.7, 429.0],
+ "outlines": {
+  "line": {"rings": 255, "straight": {"n": 3713, "mm": 7256.5}, "curved": {"n": 573, "mm": 1056.8}},
+  "text": {"rings": 171, "straight": {"n": 1526, "mm": 1861.8}, "curved": {"n": 409, "mm": 648.9}},
+  "tb": {"rings": 10, "straight": {"n": 132, "mm": 246.7}, "curved": {"n": 19, "mm": 30.2}}
+ },
+ "circles": [
+  {"c": [40.1, 89.9], "r": 6.2, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [40.5, 115.8], "r": 6.1, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [39.8, 64.5], "r": 5.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 1.7},
+  {"c": [40.8, 191.8], "r": 5.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [40.6, 140.7], "r": 5.1, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [40.7, 166.5], "r": 5.1, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.8},
+  {"c": [40.7, 191.8], "r": 3.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.8},
+  {"c": [40.7, 166.5], "r": 3.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [40.6, 140.7], "r": 3.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [32.6, 420.9], "r": 2.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [31.4, 38.2], "r": 2.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [28.5, 88.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [39.9, 420.4, 42.3, 422.5], "w": 2.4, "h": 2.2, "from": "ring"},
+  {"mm": [140.8, 62.0, 210.3, 68.9], "w": 69.5, "h": 6.9, "from": "ring", "words": ["REVISION"], "in_title_block": true},
+  {"mm": [112.5, 62.6, 126.1, 68.9], "w": 13.6, "h": 6.3, "from": "ring", "words": ["ISSUE DATE"], "in_title_block": true},
+  {"mm": [126.7, 62.6, 139.9, 68.9], "w": 13.2, "h": 6.3, "from": "ring", "in_title_block": true},
+  {"mm": [77.7, 36.3, 111.4, 43.0], "w": 33.7, "h": 6.7, "from": "ring", "words": ["BD8", "DRN"], "in_title_block": true},
+  {"mm": [77.5, 29.4, 111.4, 36.1], "w": 33.9, "h": 6.7, "from": "ring", "words": ["ENG"], "in_title_block": true},
+  {"mm": [77.5, 22.7, 111.4, 28.9], "w": 33.9, "h": 6.3, "from": "ring", "words": ["CKD"], "in_title_block": true},
+  {"mm": [112.1, 1.9, 125.7, 15.4], "w": 13.6, "h": 13.4, "from": "ring", "in_title_block": true},
+  {"mm": [77.5, 2.2, 111.6, 15.3], "w": 34.1, "h": 13.2, "from": "ring", "words": ["SCALE"], "in_title_block": true},
+  {"mm": [126.5, 1.5, 196.0, 15.1], "w": 69.5, "h": 13.7, "from": "ring", "words": ["529-04-002"], "in_title_block": true}
+ ],
+ "text": {
+  "words": 21,
+  "lines": [
+   {"mm": [26.1, 373.3, 38.0, 377.1], "text": "Utilite"},
+   {"mm": [27.2, 370.1, 38.6, 373.9], "text": "Heter"},
+   {"mm": [27.2, 303.6, 34.3, 307.4], "text": "AUI"},
+   {"mm": [112.5, 63.5, 139.5, 68.3], "text": "ISSUE DATE"},
+   {"mm": [164.9, 63.5, 185.9, 68.3], "text": "REVISION"},
+   {"mm": [212.9, 62.8, 222.2, 68.3], "text": "APP"},
+   {"mm": [87.2, 48.4, 218.9, 56.5], "text": "WBS WARD-BECK SYSTEMS"},
+   {"mm": [79.0, 37.6, 88.3, 41.4], "text": "DRN"},
+   {"mm": [89.0, 36.7, 107.7, 43.2], "text": "BD8"},
+   {"mm": [153.7, 32.8, 181.1, 41.0], "text": "M529A"},
+   {"mm": [77.9, 30.4, 87.7, 35.2], "text": "ENG"},
+   {"mm": [113.8, 24.8, 222.6, 33.2], "text": "AUXILIARY MASTER MODULE"},
+   {"mm": [77.9, 23.5, 88.3, 28.3], "text": "CKD"},
+   {"mm": [125.7, 16.8, 212.0, 25.5], "text": "FRONT PANEL LAYOUT"},
+   {"mm": [78.6, 16.4, 87.7, 21.2], "text": "APP"},
+   {"mm": [89.8, 17.1, 98.9, 21.9], "text": "Ka"},
+   {"mm": [87.2, 9.9, 101.3, 15.2], "text": "SCALE"},
+   {"mm": [136.4, 4.7, 183.3, 12.4], "text": "529-04-002"},
+   {"mm": [203.6, 9.5, 217.0, 14.8], "text": "ISSUE"}
+  ],
+  "scale": null
+ },
+ "title_block": {
+  "mm": [73.5, 0.8, 223.7, 76.9],
+  "from": "title-block words (training set)",
+  "text": [
+   "ISSUE DATE",
+   "REVISION",
+   "APP",
+   "WBS WARD-BECK SYSTEMS",
+   "DRN",
+   "BD8",
+   "M529A",
+   "ENG",
+   "AUXILIARY MASTER MODULE",
+   "CKD",
+   "FRONT PANEL LAYOUT",
+   "APP",
+   "Ka",
+   "SCALE",
+   "529-04-002",
+   "ISSUE"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 529-04-002, size B (assumed) 224 × 432 mm, 1036 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–224 mm across, 0–429 mm up",
+  "- **Outlines:** line 255 rings, 3,713 straight (7,256 mm) / 573 curved (1,057 mm); text 171 rings, 1,526 straight (1,862 mm) / 409 curved (649 mm); tb 10 rings, 132 straight (247 mm) / 19 curved (30.2 mm)",
+  "- **Circles and arcs:** 12 circles, 0 arcs; largest r 6.2 @ (40.1, 89.9), r 6.1 @ (40.5, 115.8), r 5.3 @ (39.8, 64.5), r 5.2 @ (40.8, 191.8)",
+  "- **Closed boxes:** 10 (9 in the title block)",
+  "- **Words (OCR):** 21 in 19 lines: Utilite · Heter · AUI · ISSUE DATE · REVISION · APP · WBS WARD-BECK SYSTEMS · DRN · BD8 · M529A · ENG · AUXILIARY MASTER MODULE",
+  "- **Title block:** (74, 1)–(224, 77) mm: ISSUE DATE · REVISION · APP · WBS WARD-BECK SYSTEMS · DRN · BD8 · M529A · ENG · AUXILIARY MASTER MODULE · CKD · FRONT PANEL LAYOUT · APP · Ka · SCALE · 529-04-002 · ISSUE"
+ ]
+}

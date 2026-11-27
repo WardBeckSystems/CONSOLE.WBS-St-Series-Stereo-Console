@@ -1,0 +1,85 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - 538-04-002 - MONO SWITCHER MODL.jpg",
+ "version": 1,
+ "trace": "_traces/5bda24186a89e084.svg",
+ "sheet": {
+  "number": "538-04-002",
+  "title": "Mono Switcher Modl",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [893, 2000],
+  "mm": [192.8, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [13.0, 0.2, 192.9, 404.8],
+ "outlines": {
+  "line": {"rings": 12, "straight": {"n": 778, "mm": 1984.5}, "curved": {"n": 56, "mm": 93.1}},
+  "text": {"rings": 139, "straight": {"n": 1514, "mm": 2046.3}, "curved": {"n": 457, "mm": 810.0}},
+  "tb": {"rings": 88, "straight": {"n": 2296, "mm": 4247.7}, "curved": {"n": 190, "mm": 324.0}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [70.4, 76.9, 87.9, 85.1], "w": 17.4, "h": 8.2, "from": "ring", "words": ["ISSUE |DATE"], "in_title_block": true},
+  {"mm": [89.0, 77.1, 105.8, 85.1], "w": 16.9, "h": 8.0, "from": "ring", "in_title_block": true},
+  {"mm": [25.6, 43.8, 69.5, 51.9], "w": 43.9, "h": 8.0, "from": "ring", "words": ["DRN FDTE"], "in_title_block": true},
+  {"mm": [25.7, 35.0, 69.5, 43.2], "w": 43.8, "h": 8.3, "from": "ring", "words": ["MeiJ", "ENG."], "in_title_block": true},
+  {"mm": [25.7, 26.3, 69.5, 34.1], "w": 43.8, "h": 7.8, "from": "ring", "words": ["E54 `", "CKD."], "in_title_block": true},
+  {"mm": [25.7, 17.7, 69.5, 25.7], "w": 43.8, "h": 8.0, "from": "ring", "words": ["APP"], "in_title_block": true}
+ ],
+ "text": {
+  "words": 19,
+  "lines": [
+   {"mm": [87.9, 393.8, 96.1, 398.6], "text": "WBS"},
+   {"mm": [113.1, 394.0, 125.9, 399.1], "text": "Ms384"},
+   {"mm": [71.0, 77.7, 104.7, 84.0], "text": "ISSUE |DATE"},
+   {"mm": [137.3, 78.2, 163.2, 83.9], "text": "RE VISION"},
+   {"mm": [38.0, 58.5, 192.8, 69.1], "text": "WBS WARD-BECK sybten"},
+   {"mm": [26.3, 43.8, 66.9, 52.0], "text": "DRN FDTE"},
+   {"mm": [116.8, 41.0, 147.9, 50.9], "text": "M538A"},
+   {"mm": [26.8, 36.1, 38.9, 42.1], "text": "ENG."},
+   {"mm": [44.5, 31.1, 192.8, 42.6], "text": "MeiJ 4x2 MONO SWITCHER MODL"},
+   {"mm": [26.8, 27.4, 40.2, 33.4], "text": "CKD."},
+   {"mm": [44.0, 28.3, 58.9, 33.8], "text": "E54 `"},
+   {"mm": [89.0, 21.2, 187.4, 31.0], "text": "FRONT PANEL LAYOUT"},
+   {"mm": [27.0, 18.4, 38.6, 24.3], "text": "APP"},
+   {"mm": [38.0, 10.8, 56.3, 16.6], "text": "SCALE"},
+   {"mm": [185.2, 11.0, 192.8, 16.8], "text": "ISS"},
+   {"mm": [101.9, 4.1, 161.3, 14.4], "text": "538-04-002"}
+  ],
+  "scale": null
+ },
+ "title_block": {
+  "mm": [22.4, 2.2, 157.4, 407.1],
+  "from": "title-block words (training set)",
+  "text": [
+   "WBS",
+   "Ms384",
+   "ISSUE |DATE",
+   "RE VISION",
+   "WBS WARD-BECK sybten",
+   "DRN FDTE",
+   "M538A",
+   "ENG.",
+   "MeiJ 4x2 MONO SWITCHER MODL",
+   "CKD.",
+   "E54 `",
+   "FRONT PANEL LAYOUT",
+   "APP",
+   "SCALE",
+   "538-04-002"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 538-04-002, size B (assumed) 193 × 432 mm, 893 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 13–193 mm across, 0–405 mm up",
+  "- **Outlines:** line 12 rings, 778 straight (1,984 mm) / 56 curved (93.1 mm); text 139 rings, 1,514 straight (2,046 mm) / 457 curved (810 mm); tb 88 rings, 2,296 straight (4,248 mm) / 190 curved (324 mm)",
+  "- **Closed boxes:** 6 (6 in the title block)",
+  "- **Words (OCR):** 19 in 16 lines: WBS · Ms384 · ISSUE |DATE · RE VISION · WBS WARD-BECK sybten · DRN FDTE · M538A · ENG. · MeiJ 4x2 MONO SWITCHER MODL · CKD. · E54 ` · FRONT PANEL LAYOUT",
+  "- **Title block:** (22, 2)–(157, 407) mm: WBS · Ms384 · ISSUE |DATE · RE VISION · WBS WARD-BECK sybten · DRN FDTE · M538A · ENG. · MeiJ 4x2 MONO SWITCHER MODL · CKD. · E54 ` · FRONT PANEL LAYOUT · APP · SCALE · 538-04-002"
+ ]
+}
