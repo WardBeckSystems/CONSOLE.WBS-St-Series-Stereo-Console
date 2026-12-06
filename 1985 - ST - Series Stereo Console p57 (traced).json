@@ -1,0 +1,94 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - Series Stereo Console.pdf",
+ "page": 57,
+ "version": 1,
+ "trace": "_traces/c278394b9926cd2b-p57.svg",
+ "sheet": {
+  "number": "538-04-003",
+  "title": "Mono Switcher Module Front Panel Layout",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [927, 2000],
+  "mm": [200.1, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "57", "pages": "58"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, -0.1, 200.1, 410.2],
+ "outlines": {
+  "line": {"rings": 202, "straight": {"n": 3125, "mm": 4832.2}, "curved": {"n": 438, "mm": 630.2}},
+  "text": {"rings": 150, "straight": {"n": 2135, "mm": 2671.4}, "curved": {"n": 504, "mm": 825.4}},
+  "tb": {"rings": 9, "straight": {"n": 181, "mm": 326.4}, "curved": {"n": 30, "mm": 49.9}}
+ },
+ "circles": [{"c": [101.6, 154.0], "r": 3.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [70.8, 142.5, 134.3, 399.0], "w": 63.5, "h": 256.5, "from": "ring", "words": ["445380", "Wus"]},
+  {"mm": [75.1, 147.7, 130.2, 396.4], "w": 55.1, "h": 248.7, "from": "ring", "words": ["445380", "Wus"]},
+  {"mm": [79.4, 179.4, 96.7, 266.2], "w": 17.3, "h": 86.8, "from": "ring"},
+  {"mm": [108.4, 254.3, 117.0, 265.6], "w": 8.6, "h": 11.2, "from": "ring"},
+  {"mm": [67.6, 75.8, 84.6, 84.3], "w": 17.1, "h": 8.4, "from": "ring", "in_title_block": true},
+  {"mm": [103.6, 75.7, 192.8, 84.1], "w": 89.2, "h": 8.4, "from": "ring", "words": ["RE VISION"], "in_title_block": true},
+  {"mm": [85.7, 75.8, 102.8, 84.0], "w": 17.1, "h": 8.2, "from": "ring", "in_title_block": true},
+  {"mm": [22.9, 33.4, 66.5, 41.7], "w": 43.6, "h": 8.3, "from": "ring", "words": ["HWw", "ENG:"], "in_title_block": true},
+  {"mm": [22.7, 24.6, 66.3, 32.7], "w": 43.6, "h": 8.0, "from": "ring", "words": ["CKd", "10"], "in_title_block": true},
+  {"mm": [22.7, 15.6, 66.4, 24.0], "w": 43.8, "h": 8.4, "from": "ring", "words": ["APP K ^"], "in_title_block": true},
+  {"mm": [12.5, 5.8, 18.1, 9.5], "w": 5.6, "h": 3.7, "from": "ring", "words": ["WB3ss"]}
+ ],
+ "text": {
+  "words": 22,
+  "lines": [
+   {"mm": [84.6, 388.0, 93.1, 392.3], "text": "Wus"},
+   {"mm": [112.1, 388.4, 124.6, 392.7], "text": "445380"},
+   {"mm": [68.0, 76.6, 102.1, 83.1], "text": "ISSUE DATE"},
+   {"mm": [134.9, 77.1, 161.7, 83.1], "text": "RE VISION"},
+   {"mm": [34.8, 57.2, 200.1, 68.0], "text": "WBS WARD-BECK sysTenI"},
+   {"mm": [23.7, 43.6, 60.7, 50.8], "text": "DRN,BD jn"},
+   {"mm": [50.5, 41.7, 59.4, 47.4], "text": "82"},
+   {"mm": [121.1, 38.4, 153.5, 47.5], "text": "M538B"},
+   {"mm": [39.1, 28.9, 200.1, 41.2], "text": "HWw 4X2 MONO SWITCHER MODULE"},
+   {"mm": [23.5, 34.8, 36.9, 40.8], "text": "ENG:"},
+   {"mm": [23.7, 25.7, 47.3, 31.9], "text": "CKd 10"},
+   {"mm": [87.4, 18.4, 190.4, 29.1], "text": "FRONT PANEL LAYOUT"},
+   {"mm": [23.5, 15.8, 48.4, 23.2], "text": "APP K ^"},
+   {"mm": [35.0, 8.9, 53.5, 14.8], "text": "SCALE"},
+   {"mm": [98.7, 1.5, 155.9, 11.3], "text": "538-04-003"},
+   {"mm": [184.8, 8.4, 200.1, 14.4], "text": "ISSUE"},
+   {"mm": [4.3, 4.7, 25.5, 10.7], "text": "WB3ss"},
+   {"mm": [3.2, 0.9, 25.5, 3.5], "text": "Preservation Society"}
+  ],
+  "scale": null
+ },
+ "title_block": {
+  "mm": [19.4, 0.0, 200.1, 91.8],
+  "from": "title-block words (training set)",
+  "text": [
+   "ISSUE DATE",
+   "RE VISION",
+   "WBS WARD-BECK sysTenI",
+   "DRN,BD jn",
+   "82",
+   "M538B",
+   "HWw 4X2 MONO SWITCHER MODULE",
+   "ENG:",
+   "CKd 10",
+   "FRONT PANEL LAYOUT",
+   "APP K ^",
+   "SCALE",
+   "538-04-003",
+   "ISSUE"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 538-04-003, size B (assumed) 200 × 432 mm, 927 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–200 mm across, 0–410 mm up",
+  "- **Outlines:** line 202 rings, 3,125 straight (4,832 mm) / 438 curved (630 mm); text 150 rings, 2,135 straight (2,671 mm) / 504 curved (825 mm); tb 9 rings, 181 straight (326 mm) / 30 curved (49.9 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 3.9 @ (101.6, 154.0)",
+  "- **Closed boxes:** 11 (6 in the title block); named: 445380 Wus; 445380 Wus; WB3ss",
+  "- **Words (OCR):** 22 in 18 lines: Wus · 445380 · ISSUE DATE · RE VISION · WBS WARD-BECK sysTenI · DRN,BD jn · 82 · M538B · HWw 4X2 MONO SWITCHER MODULE · ENG: · CKd 10 · FRONT PANEL LAYOUT",
+  "- **Title block:** (19, 0)–(200, 92) mm: ISSUE DATE · RE VISION · WBS WARD-BECK sysTenI · DRN,BD jn · 82 · M538B · HWw 4X2 MONO SWITCHER MODULE · ENG: · CKd 10 · FRONT PANEL LAYOUT · APP K ^ · SCALE · 538-04-003 · ISSUE"
+ ]
+}

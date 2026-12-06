@@ -1,0 +1,62 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - ward beck systems st console installation.pdf",
+ "page": 19,
+ "version": 1,
+ "trace": "_traces/0d5818249a152633-p19.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "19", "pages": "21"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [12.3, 22.7, 333.8, 431.8],
+ "outlines": {
+  "line": {"rings": 52, "straight": {"n": 1485, "mm": 3327.4}, "curved": {"n": 41, "mm": 64.0}},
+  "text": {"rings": 273, "straight": {"n": 2445, "mm": 2882.0}, "curved": {"n": 652, "mm": 991.3}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 26,
+  "lines": [
+   {"mm": [27.0, 399.6, 140.6, 410.4], "text": "WARD-BECK SYSTEMS LTD_"},
+   {"mm": [144.7, 364.4, 169.5, 371.9], "text": "IV-3 OB"},
+   {"mm": [171.6, 365.3, 182.4, 372.3], "text": "VAN"},
+   {"mm": [141.6, 351.5, 185.7, 359.6], "text": "AUdIO_CONSOLE"},
+   {"mm": [127.6, 337.9, 201.2, 346.5], "text": "REPLACEABLE_PARTS_LIST"},
+   {"mm": [242.9, 314.8, 280.7, 321.7], "text": "PART NUMBER"},
+   {"mm": [101.7, 311.3, 138.8, 318.3], "text": "DESCRIPTION"},
+   {"mm": [196.9, 313.5, 208.3, 320.0], "text": "MFG"},
+   {"mm": [43.2, 309.8, 63.7, 316.8], "text": "SYMBOL"},
+   {"mm": [243.1, 301.2, 274.2, 309.1], "text": "4861-3332"},
+   {"mm": [102.6, 297.9, 133.4, 304.9], "text": "Led Green"},
+   {"mm": [197.5, 300.1, 225.0, 307.1], "text": "DIALIGHT"},
+   {"mm": [43.2, 296.4, 55.1, 303.4], "text": "LED"},
+   {"mm": [102.6, 285.0, 113.8, 291.5], "text": "Led"},
+   {"mm": [115.9, 285.0, 126.7, 291.9], "text": "Red"},
+   {"mm": [197.5, 287.1, 225.0, 294.1], "text": "DIALIGHT"},
+   {"mm": [244.0, 288.2, 274.2, 295.2], "text": "4761-3331"},
+   {"mm": [103.0, 271.4, 147.2, 279.1], "text": "Lamps Holders"},
+   {"mm": [197.8, 273.8, 225.6, 281.7], "text": "DIALIGHT"},
+   {"mm": [243.8, 274.6, 271.6, 282.5], "text": "910-301X"},
+   {"mm": [103.6, 258.6, 157.6, 265.6], "text": "Pushbutton Lamps"},
+   {"mm": [198.4, 261.0, 222.6, 268.0], "text": "SPECTRO"},
+   {"mm": [244.4, 261.7, 255.2, 268.1], "text": "387"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 12–334 mm across, 23–432 mm up",
+  "- **Outlines:** line 52 rings, 1,485 straight (3,327 mm) / 41 curved (64.0 mm); text 273 rings, 2,445 straight (2,882 mm) / 652 curved (991 mm)",
+  "- **Words (OCR):** 26 in 23 lines: WARD-BECK SYSTEMS LTD_ · IV-3 OB · VAN · AUdIO_CONSOLE · REPLACEABLE_PARTS_LIST · PART NUMBER · DESCRIPTION · MFG · SYMBOL · 4861-3332 · Led Green · DIALIGHT"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - ward beck systems st console installation.pdf",
+ "page": 11,
+ "version": 1,
+ "trace": "_traces/0d5818249a152633-p11.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "11", "pages": "21"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [3.9, 4.5, 333.8, 431.8],
+ "outlines": {
+  "line": {"rings": 83, "straight": {"n": 1540, "mm": 2770.2}, "curved": {"n": 121, "mm": 184.7}},
+  "text": {"rings": 362, "straight": {"n": 2891, "mm": 3097.7}, "curved": {"n": 779, "mm": 1135.7}},
+  "tb": {"rings": 1, "straight": {"n": 3, "mm": 2.4}, "curved": {"n": 2, "mm": 2.4}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 38,
+  "lines": [
+   {"mm": [28.5, 407.0, 141.0, 417.3], "text": "WAAD-BECX SYSTeMB LTD"},
+   {"mm": [192.2, 410.2, 243.1, 417.9], "text": "WBS  MAINTENANCE _"},
+   {"mm": [256.9, 410.6, 271.6, 418.3], "text": "Page"},
+   {"mm": [140.3, 356.2, 218.1, 365.1], "text": "\"fail-safe\" mode, where"},
+   {"mm": [252.0, 358.4, 278.9, 366.1], "text": "norma ] Iy"},
+   {"mm": [46.4, 354.5, 67.6, 361.5], "text": "Relays"},
+   {"mm": [70.2, 355.2, 101.3, 362.1], "text": "which are"},
+   {"mm": [104.1, 356.2, 129.3, 362.7], "text": "used in"},
+   {"mm": [220.2, 357.7, 249.1, 364.7], "text": "they are"},
+   {"mm": [134.3, 349.8, 178.8, 356.7], "text": "basis, should"},
+   {"mm": [180.7, 350.8, 188.9, 357.3], "text": "be"},
+   {"mm": [191.5, 350.8, 215.3, 357.8], "text": "checked"},
+   {"mm": [218.1, 351.5, 229.3, 358.4], "text": "for"},
+   {"mm": [231.9, 351.5, 279.4, 359.6], "text": "overheating or"},
+   {"mm": [46.4, 347.6, 87.7, 355.3], "text": "energized on"},
+   {"mm": [97.6, 349.3, 131.7, 355.8], "text": "continuous"},
+   {"mm": [238.6, 345.4, 253.7, 351.9], "text": "from"},
+   {"mm": [262.1, 345.4, 279.6, 353.6], "text": "relay"},
+   {"mm": [46.4, 341.6, 84.2, 348.5], "text": "the effects"},
+   {"mm": [86.4, 342.8, 93.9, 349.3], "text": "of"},
+   {"mm": [96.5, 342.8, 123.5, 349.8], "text": "residua]"},
+   {"mm": [125.7, 342.8, 159.1, 350.3], "text": "magnetism."},
+   {"mm": [165.6, 343.9, 200.1, 350.9], "text": "When power"},
+   {"mm": [202.3, 344.4, 209.9, 351.3], "text": "is"},
+   {"mm": [212.0, 344.8, 236.4, 351.7], "text": "removed"},
+   {"mm": [79.9, 335.7, 146.6, 343.6], "text": "armature should drop"},
+   {"mm": [148.3, 336.8, 159.1, 343.8], "text": "out"},
+   {"mm": [161.3, 336.8, 201.2, 344.5], "text": "immediately."},
+   {"mm": [47.1, 334.6, 77.5, 342.3], "text": "coj] , the"}
+  ]
+ },
+ "title_block": {
+  "mm": [184.9, 342.2, 249.8, 426.4],
+  "from": "title-block words (training set)",
+  "text": ["WBS  MAINTENANCE _", "they are", "be", "checked", "for", "from", "is", "removed"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 4–334 mm across, 4–432 mm up",
+  "- **Outlines:** line 83 rings, 1,540 straight (2,770 mm) / 121 curved (185 mm); text 362 rings, 2,891 straight (3,098 mm) / 779 curved (1,136 mm); tb 1 rings, 3 straight (2.4 mm) / 2 curved (2.4 mm)",
+  "- **Words (OCR):** 38 in 29 lines: WAAD-BECX SYSTeMB LTD · WBS  MAINTENANCE _ · Page · \"fail-safe\" mode, where · norma ] Iy · Relays · which are · used in · they are · basis, should · be · checked",
+  "- **Title block:** (185, 342)–(250, 426) mm: WBS  MAINTENANCE _ · they are · be · checked · for · from · is · removed"
+ ]
+}

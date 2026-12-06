@@ -1,0 +1,60 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - Binder1.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/8d72901c1515b05e-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1547, 2000],
+  "mm": [334.0, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "64"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [22.0, 4.6, 332.3, 431.8],
+ "outlines": {
+  "line": {"rings": 88, "straight": {"n": 1958, "mm": 5589.1}, "curved": {"n": 127, "mm": 270.8}},
+  "text": {"rings": 84, "straight": {"n": 1372, "mm": 3307.4}, "curved": {"n": 234, "mm": 424.4}},
+  "tb": {"rings": 12, "straight": {"n": 286, "mm": 1091.0}, "curved": {"n": 30, "mm": 119.5}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 15,
+  "lines": [
+   {"mm": [190.0, 389.7, 275.3, 411.3], "text": "WBS"},
+   {"mm": [190.0, 353.6, 274.6, 375.2], "text": "WBS"},
+   {"mm": [189.8, 316.9, 274.8, 338.8], "text": "WBS"},
+   {"mm": [189.3, 279.6, 274.6, 301.2], "text": "WBS"},
+   {"mm": [190.0, 242.9, 274.6, 264.5], "text": "WBS"},
+   {"mm": [189.8, 206.2, 274.2, 228.0], "text": "WBS"},
+   {"mm": [189.8, 169.5, 274.0, 191.1], "text": "WBS"},
+   {"mm": [189.8, 133.4, 274.2, 154.8], "text": "WBS"},
+   {"mm": [190.0, 102.6, 268.8, 110.5], "text": "SERIES STEREO CONSOLE"},
+   {"mm": [179.2, 102.6, 187.8, 109.0], "text": "ST"},
+   {"mm": [189.8, 59.6, 274.4, 80.7], "text": "WBS"},
+   {"mm": [190.4, 23.3, 274.6, 44.4], "text": "WBS"},
+   {"mm": [35.4, 29.4, 92.6, 37.0], "text": "WARD-BeCk"},
+   {"mm": [95.9, 28.9, 161.3, 37.1], "text": "bybteMB LTD_"}
+  ]
+ },
+ "title_block": {
+  "mm": [28.7, 14.6, 281.9, 419.9],
+  "from": "title-block words (training set)",
+  "text": ["WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "SERIES STEREO CONSOLE", "ST", "WBS", "WBS", "WARD-BeCk", "bybteMB LTD_"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1547 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 22–332 mm across, 5–432 mm up",
+  "- **Outlines:** line 88 rings, 1,958 straight (5,589 mm) / 127 curved (271 mm); text 84 rings, 1,372 straight (3,307 mm) / 234 curved (424 mm); tb 12 rings, 286 straight (1,091 mm) / 30 curved (120 mm)",
+  "- **Words (OCR):** 15 in 14 lines: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS · SERIES STEREO CONSOLE · ST · WBS · WBS",
+  "- **Title block:** (29, 15)–(282, 420) mm: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS · SERIES STEREO CONSOLE · ST · WBS · WBS · WARD-BeCk · bybteMB LTD_"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - ward beck systems st console installation.pdf",
+ "page": 4,
+ "version": 1,
+ "trace": "_traces/0d5818249a152633-p4.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "4", "pages": "21"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [4.5, 7.8, 333.8, 431.8],
+ "outlines": {
+  "line": {"rings": 68, "straight": {"n": 1392, "mm": 2950.9}, "curved": {"n": 76, "mm": 117.3}},
+  "text": {"rings": 175, "straight": {"n": 2042, "mm": 2562.1}, "curved": {"n": 420, "mm": 652.0}},
+  "tb": {"rings": 15, "straight": {"n": 106, "mm": 110.5}, "curved": {"n": 18, "mm": 22.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 15,
+  "lines": [
+   {"mm": [113.6, 400.7, 271.8, 415.0], "text": "WARD-BECK SYSTEME M1h2x2"},
+   {"mm": [250.9, 405.0, 274.4, 415.1], "text": "LTD_"},
+   {"mm": [46.6, 392.1, 230.6, 407.2], "text": "WES PAOGRESS AVENUE TELEPHONE"},
+   {"mm": [178.3, 398.3, 245.9, 405.3], "text": "SCAABOAOUGH ONTARIC"},
+   {"mm": [234.0, 394.9, 271.8, 399.7], "text": "416,438-6550"},
+   {"mm": [134.1, 392.1, 164.7, 397.4], "text": "055-25399"},
+   {"mm": [113.8, 238.8, 212.4, 258.2], "text": "WBS MAINTENANCE"},
+   {"mm": [243.8, 64.3, 263.0, 72.5], "text": "ISSUE"},
+   {"mm": [226.7, 56.6, 267.1, 64.7], "text": "DECEMBER 2,"},
+   {"mm": [270.3, 58.3, 286.1, 66.0], "text": "1988"}
+  ]
+ },
+ "title_block": {
+  "mm": [106.9, 55.6, 269.5, 423.7],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEME M1h2x2",
+   "LTD_",
+   "WES PAOGRESS AVENUE TELEPHONE",
+   "SCAABOAOUGH ONTARIC",
+   "416,438-6550",
+   "055-25399",
+   "WBS MAINTENANCE",
+   "ISSUE",
+   "DECEMBER 2,"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 4–334 mm across, 8–432 mm up",
+  "- **Outlines:** line 68 rings, 1,392 straight (2,951 mm) / 76 curved (117 mm); text 175 rings, 2,042 straight (2,562 mm) / 420 curved (652 mm); tb 15 rings, 106 straight (110 mm) / 18 curved (22.9 mm)",
+  "- **Words (OCR):** 15 in 10 lines: WARD-BECK SYSTEME M1h2x2 · LTD_ · WES PAOGRESS AVENUE TELEPHONE · SCAABOAOUGH ONTARIC · 416,438-6550 · 055-25399 · WBS MAINTENANCE · ISSUE · DECEMBER 2, · 1988",
+  "- **Title block:** (107, 56)–(270, 424) mm: WARD-BECK SYSTEME M1h2x2 · LTD_ · WES PAOGRESS AVENUE TELEPHONE · SCAABOAOUGH ONTARIC · 416,438-6550 · 055-25399 · WBS MAINTENANCE · ISSUE · DECEMBER 2,"
+ ]
+}

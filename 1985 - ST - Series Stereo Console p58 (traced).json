@@ -1,0 +1,68 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - Series Stereo Console.pdf",
+ "page": 58,
+ "version": 1,
+ "trace": "_traces/c278394b9926cd2b-p58.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "58", "pages": "58"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 1.3, 333.8, 418.8],
+ "outlines": {
+  "line": {"rings": 89, "straight": {"n": 574, "mm": 976.1}, "curved": {"n": 166, "mm": 231.9}},
+  "text": {"rings": 164, "straight": {"n": 1951, "mm": 2353.2}, "curved": {"n": 429, "mm": 632.1}},
+  "tb": {"rings": 3, "straight": {"n": 397, "mm": 475.4}, "curved": {"n": 56, "mm": 82.7}}
+ },
+ "circles": [
+  {"c": [329.0, 139.5], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [329.1, 415.9], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [328.8, 258.1], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [328.4, 218.5], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [328.8, 21.1], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [329.0, 60.5], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [329.0, 99.9], "r": 2.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [0.0, 1.3, 41.0, 17.9], "w": 41.0, "h": 16.6, "from": "ring", "words": ["WBS5", "Preservation Society"]},
+  {"mm": [17.9, 8.4, 25.5, 13.4], "w": 7.6, "h": 5.0, "from": "ring", "words": ["WBS5"]}
+ ],
+ "text": {
+  "words": 12,
+  "lines": [
+   {"mm": [117.9, 73.2, 210.1, 96.9], "text": "WBS"},
+   {"mm": [87.4, 51.0, 244.2, 61.3], "text": "WARD-BECK SYSTEMS LTD,"},
+   {"mm": [103.0, 38.9, 229.3, 45.8], "text": "DUKE McLANE U.S. REPRESENTATIVE"},
+   {"mm": [83.1, 29.1, 145.7, 36.1], "text": "4012 MENDENHALL"},
+   {"mm": [147.9, 28.9, 199.5, 36.6], "text": "DRIVE, DALLAS,"},
+   {"mm": [201.9, 28.5, 248.9, 36.7], "text": "TEXAS 75234"},
+   {"mm": [87.7, 17.7, 244.4, 26.1], "text": "TELEX: 79-1964 TELEPHONE: 214/247-5999"},
+   {"mm": [6.5, 6.5, 35.6, 14.6], "text": "WBS5"},
+   {"mm": [4.1, 0.9, 36.5, 5.4], "text": "Preservation Society"}
+  ]
+ },
+ "title_block": {
+  "mm": [80.7, 42.4, 250.9, 105.5],
+  "from": "title-block words (training set)",
+  "text": ["WBS", "WARD-BECK SYSTEMS LTD,", "DUKE McLANE U.S. REPRESENTATIVE"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–334 mm across, 1–419 mm up",
+  "- **Outlines:** line 89 rings, 574 straight (976 mm) / 166 curved (232 mm); text 164 rings, 1,951 straight (2,353 mm) / 429 curved (632 mm); tb 3 rings, 397 straight (475 mm) / 56 curved (82.7 mm)",
+  "- **Circles and arcs:** 7 circles, 0 arcs; largest r 2.8 @ (329.0, 139.5), r 2.8 @ (329.1, 415.9), r 2.8 @ (328.8, 258.1), r 2.8 @ (328.4, 218.5)",
+  "- **Closed boxes:** 2; named: WBS5 Preservation Society; WBS5",
+  "- **Words (OCR):** 12 in 9 lines: WBS · WARD-BECK SYSTEMS LTD, · DUKE McLANE U.S. REPRESENTATIVE · 4012 MENDENHALL · DRIVE, DALLAS, · TEXAS 75234 · TELEX: 79-1964 TELEPHONE: 214/247-5999 · WBS5 · Preservation Society",
+  "- **Title block:** (81, 42)–(251, 106) mm: WBS · WARD-BECK SYSTEMS LTD, · DUKE McLANE U.S. REPRESENTATIVE"
+ ]
+}

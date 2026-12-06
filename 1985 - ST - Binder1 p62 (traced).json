@@ -1,0 +1,32 @@
+{
+ "drawing": "Consoles/1980-1989/WBS St Series Stereo Console/1985 - ST - Binder1.pdf",
+ "page": 62,
+ "version": 1,
+ "trace": "_traces/8d72901c1515b05e-p62.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1500],
+  "mm": [431.8, 323.9],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "62", "pages": "64"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, -0.1, 416.3, 323.8],
+ "outlines": {"line": {"rings": 2019, "straight": {"n": 21808, "mm": 22809.8}, "curved": {"n": 5061, "mm": 6142.6}}},
+ "circles": [],
+ "boxes": [{"mm": [342.6, 253.0, 345.4, 255.2], "w": 2.8, "h": 2.2, "from": "ring"}],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 432 × 324 mm, 2000 × 1500 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–416 mm across, 0–324 mm up",
+  "- **Outlines:** line 2,019 rings, 21,808 straight (22,810 mm) / 5,061 curved (6,143 mm)",
+  "- **Closed boxes:** 1"
+ ]
+}
